@@ -37,7 +37,7 @@ media: talk-awsugblr-2026-1.jpg, talk-awsugblr-2026-2.jpg, talk-awsugblr-2026-3.
 slides:
 video:
 event: https://luma.com/rvaw7bgu
-post:
+post: https://www.linkedin.com/feed/update/urn:li:activity:7528849720740298752/
 ---
 type: talk
 title: Contain, Forecast, Adjudicate: Three Agent Controls No Protocol Gives You
