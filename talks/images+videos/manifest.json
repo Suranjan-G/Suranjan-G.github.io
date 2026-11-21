@@ -79,6 +79,26 @@
     "public_id": "talks/IMG_3051",
     "sha256": "a61e8c20c61d037cd86530a773e90efedce77833b2c734683253acba723c9d90"
   },
+  "talk-awsugblr-2026-1.jpg": {
+    "kind": "image",
+    "public_id": "talks/talk-awsugblr-2026-1",
+    "sha256": "f19881f95546d7abb9b59b458eeca9c2f67bf4274937fc8624cec4a88bde2140"
+  },
+  "talk-awsugblr-2026-2.jpg": {
+    "kind": "image",
+    "public_id": "talks/talk-awsugblr-2026-2",
+    "sha256": "831c7bd511751fc307c62f5d97cb359316015df5f5e3a4bf8fdc0737f6f614b2"
+  },
+  "talk-awsugblr-2026-3.jpg": {
+    "kind": "image",
+    "public_id": "talks/talk-awsugblr-2026-3",
+    "sha256": "aea5ceebd175f163df26fd5e23f5d78ee6e277277f1eb0aeebbfc13697ea6de9"
+  },
+  "talk-awsugblr-2026-4.jpg": {
+    "kind": "image",
+    "public_id": "talks/talk-awsugblr-2026-4",
+    "sha256": "6e7db9f0875aa59647a84fe63f93cb3b5d1de8db58673b7ccfe515d1f178f3e9"
+  },
   "talk-futureofdata-2026-1.jpeg": {
     "kind": "image",
     "public_id": "talks/talk-futureofdata-2026-1",

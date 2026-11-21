@@ -29,6 +29,17 @@
 
 ---
 type: talk
+title: Your Agent Is Lying to You: Catching Silent Failures in Multi-Agent Systems on Amazon Bedrock
+venue: AWS User Group Bengaluru, Architecting Resilient Agents: Workflows, MCP and AWS, at ZopSmart, Bengaluru
+date: 2026-11-21
+description: Agent frameworks are built to recover from errors, not to report them. Dropped parameters, merged retries, lossy handoffs and untraceable eval scores all look like success. The fix is to log every model call raw, one record per attempt, through one layer that nothing can bypass.
+media: talk-awsugblr-2026-1.jpg, talk-awsugblr-2026-2.jpg, talk-awsugblr-2026-3.jpg, talk-awsugblr-2026-4.jpg
+slides:
+video:
+event: https://luma.com/rvaw7bgu
+post:
+---
+type: talk
 title: Contain, Forecast, Adjudicate: Three Agent Controls No Protocol Gives You
 venue: Future of Data Bangalore, with Cloudera, Docker and Collabnix, Bengaluru
 date: 2026-09-05
