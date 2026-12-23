@@ -13,21 +13,20 @@
 type: highlight
 primary_badge: NeurIPS 2026
 muted_badge: Workshop
-title: [Agents Retrieve but Do Not Re-Derive: Coherence Costs Concentrate on Conclusion](https://openreview.net/pdf?id=vNQcrBtiMb)
+title: Agents Retrieve but Do Not Re-Derive: Coherence Costs Concentrate on Conclusion
 citation: Goswami, Suranjan, Karan Bharadwaj, and Manu Ghulyani. _NeurIPS 2026 Workshop on Resource-Aware Agentic AI_, 2026.
 
 ---
 type: highlight
-primary_badge: A*
-muted_badge: ICLR 2026
-title: IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs
-citation: A* ICLR publication, 2026.
+primary_badge: ICLR 2026
+title: [IndicVisionBench: Benchmarking Cultural and Multilingual Understanding in VLMs](https://openreview.net/pdf?id=LmJoLn04iL)
+citation: Ali Faraz, Akash, Shaharukh Khan, Raja Kolla, Akshat Patidar, Suranjan Goswami, Abhinav Ravi, Chandra Khatri, and Shubham Agarwal. _International Conference on Learning Representations (ICLR)_, 2026.
 
 ---
 type: highlight
 primary_badge: IF: 14.7
 muted_badge: Information Fusion
-title: An image information fusion based simple diffusion network leveraging the segment anything model for guided attention on thermal images producing colorized pedestrian masks
+title: [An image information fusion based simple diffusion network leveraging the segment anything model for guided attention on thermal images producing colorized pedestrian masks](https://www.sciencedirect.com/science/article/abs/pii/S1566253524003968)
 citation: Goswami, Suranjan, and Satish Kumar Singh. _Information Fusion_ 113 (2025): 102618.
 
 ---
