@@ -14,7 +14,7 @@ type: highlight
 primary_badge: NeurIPS 2026
 muted_badge: Workshop
 title: [Agents Retrieve but Do Not Re-Derive: Coherence Costs Concentrate on Conclusion](https://openreview.net/pdf?id=vNQcrBtiMb)
-citation: Goswami, Suranjan, Karan Bharadwaj, and Manu Ghulyani. _NeurIPS 2026 Workshop on Resource-Aware Agentic AI_, 2026.
+citation: Suranjan Goswami, Karan Bharadwaj, and Manu Ghulyani. _NeurIPS 2026 Workshop on Resource-Aware Agentic AI_, 2026.
 
 ---
 type: highlight
