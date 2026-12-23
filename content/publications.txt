@@ -26,9 +26,9 @@ citation: Ali Faraz, Akash, Shaharukh Khan, Raja Kolla, Akshat Patidar, Suranjan
 ---
 type: highlight
 primary_badge: Information Fusion
-muted_badge: IF: 14.7
+muted_badge: Journal
 title: [An image information fusion based simple diffusion network leveraging the segment anything model for guided attention on thermal images producing colorized pedestrian masks](https://www.sciencedirect.com/science/article/abs/pii/S1566253524003968)
-citation: Goswami, Suranjan, and Satish Kumar Singh. _Information Fusion_ 113 (2025): 102618.
+citation: Goswami, Suranjan, and Satish Kumar Singh. _Information Fusion_ 113 (2025): 102618. (IF: 17.4)
 
 ---
 type: paper
