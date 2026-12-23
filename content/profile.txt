@@ -20,9 +20,9 @@ hero_intro: Postdoctoral Fellow at Sungkyunkwan University (SKKU), South Korea, 
 hero_recent: Recent: a ==NeurIPS 2026 paper== on why agents act on stale shared memory (_Agents Retrieve but Do Not Re-Derive_) and an _Information Fusion_ 2025 paper (IF: 14.7) on a diffusion-based network for thermal pedestrian colorization.
 
 # ---- About page ----
-about_description: About Suranjan Goswami — AI & Computer Vision researcher, PhD from IIIT Allahabad. Background, education, awards, and hobbies.
-about_lead: AI & Computer Vision researcher. PhD from IIIT Allahabad. Postdoctoral Fellow at SKKU, South Korea.
-about_summary: I'm an AI and Computer Vision researcher with a PhD from the Indian Institute of Information Technology, Allahabad. My work spans deep learning vision platforms — from thermal image colorization and 3D point cloud registration to agentic AI orchestration. I'm particularly focused on enhancing performance and efficiency in vision-driven and multi-agent systems, and I've published in venues including ICLR (A*), a NeurIPS workshop, and _Information Fusion_.
+about_description: About Suranjan Goswami — Agentic AI & Computer Vision researcher, PhD from IIIT Allahabad. Background, education, awards, and hobbies.
+about_lead: Agentic AI & Computer Vision researcher. PhD from IIIT Allahabad. Postdoctoral Fellow at SKKU, South Korea.
+about_summary: I'm an Agentic AI and Computer Vision researcher with a PhD from the Indian Institute of Information Technology, Allahabad. My work spans deep learning vision platforms — from thermal image colorization and 3D point cloud registration to agentic AI orchestration. I'm particularly focused on enhancing performance and efficiency in vision-driven and multi-agent systems, and I've published in venues including ICLR (A*), a NeurIPS workshop, and _Information Fusion_.
 
 # One paragraph per bullet — each rendered as a <p> on the About page
 about_trajectory:
