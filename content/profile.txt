@@ -11,6 +11,7 @@
 
 name: Suranjan Goswami
 tagline: AI & Computer Vision Researcher · PhD, IIIT Allahabad
+photo: /img/profile.jpg
 
 # ---- Home page ----
 home_title: Suranjan Goswami — AI & Computer Vision Researcher

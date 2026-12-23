@@ -383,6 +383,9 @@ def build_home(profile: dict) -> str:
     main = (
         '  <main>\n'
         '    <section class="hero">\n'
+        + (f'      <img class="hero-photo" src="{esc(profile["photo"])}" alt="Photo of {esc(profile.get("name", ""))}" width="200" height="200">\n'
+           if profile.get("photo") else '')
+        + '      <div class="hero-text">\n'
         f'      <h1>{esc(profile.get("name", ""))}</h1>\n'
         f'      <p class="tagline">{esc(profile.get("tagline", ""))}</p>\n'
         f'      <p>{md_inline(profile.get("hero_intro", ""))}</p>\n'
@@ -394,6 +397,7 @@ def build_home(profile: dict) -> str:
         + f'        <a href="{esc(profile.get("linkedin", ""))}">LinkedIn</a>\n'
         f'        <a href="{esc(profile.get("scholar", ""))}">Google Scholar</a>\n'
         f'        <a href="{esc(profile.get("dataport", ""))}">IEEE Dataport</a>\n'
+        '      </div>\n'
         '      </div>\n'
         '    </section>\n\n'
         '    <section>\n'
