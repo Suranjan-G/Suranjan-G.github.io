@@ -755,7 +755,8 @@ def build_talks(profile: dict, talks: list[dict], manifest: dict) -> str:
         # Optional links
         link_bits = []
         for key, label in [("slides", "Slides"), ("video", "Video"),
-                           ("event", "Event page"), ("post", "LinkedIn post")]:
+                           ("event", "Event page"), ("post", "LinkedIn post"),
+                           ("whitepaper", "Whitepaper")]:
             url = (t.get(key) or "").strip()
             if url:
                 link_bits.append(f'            <a href="{esc(url)}">{label}</a>')

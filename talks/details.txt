@@ -26,6 +26,7 @@
 #   video        URL to external recording (e.g. YouTube), or leave blank
 #   event        URL to event page, or leave blank
 #   post         URL to a LinkedIn (or other) post about the event, or leave blank
+#   whitepaper   URL to a whitepaper or report from the event, or leave blank
 
 ---
 type: talk
@@ -60,6 +61,7 @@ slides:
 video:
 event:
 post: https://lnkd.in/p/gDPWgN9g
+whitepaper: https://www.media.mit.edu/publications/digidoot-tradeoffs-in-achieving-citizen-centric-agentic-solutions/
 ---
 type: talk
 title: Agents that actually ship, work: Building Observable Multi-Agent Systems with Gemini
