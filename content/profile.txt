@@ -33,7 +33,7 @@ about_trajectory:
 
 # ---- Experience page ----
 experience_description: Suranjan Goswami's work experience: SKKU, Nasiko, Ola Electric, Trimble, DRDO. Agentic AI, 3D vision, multi-spectral odometry, thermal imaging.
-experience_lead: A decade across DRDO, Trimble, Ola Electric, and Nasiko, spanning image processing research, industrial 3D vision, and agentic AI. Now a Postdoctoral Fellow at SKKU, South Korea.
+experience_lead: A decade across DRDO, Trimble, Ola Electric, and Nasiko, spanning image processing research, industrial 3D vision, and agentic AI. Now a Postdoctoral Fellow at SKKU, South Korea, in the Department of Advanced Materials Science and Engineering.
 
 # ---- Publications page ----
 publications_description: Publications by Suranjan Goswami: NeurIPS 2026 workshop, ICLR 2026 (A*), Information Fusion 2025 (IF: 14.7), Pattern Recognition Letters 2020, and IEEE Dataport releases.
