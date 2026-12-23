@@ -2,8 +2,21 @@
 
 Personal website. Plain HTML + CSS, generated from text sources by a single Python script (`sync.py`). No third-party dependencies. Hosted on GitHub Pages.
 
+## Use this as a template
+
+Others are welcome to use this site as a template for their own personal website. Click **Use this template** on GitHub (or fork the repo), then replace my details with yours:
+
+1. Edit the text files in `content/` and `talks/details.txt`. Every page is generated from these.
+2. Replace `img/profile.jpg` with your own photo (a square image of 400×400 px or larger).
+3. Put your own domain in `CNAME`, and replace `suranjangoswami.com` in the `canonical=` lines of `sync.py`.
+4. Set `CLOUDINARY_CLOUD_NAME` in `sync.py` to your own Cloudinary account, or leave talk media local.
+5. Run `python3 sync.py` to regenerate every page, then deploy as described in [Deploy to GitHub Pages](#deploy-to-github-pages).
+
+Please replace all of my personal content (bio, photo, publications, talks) before you publish your copy.
+
 ## Contents
 
+- [Use this as a template](#use-this-as-a-template)
 - [Structure](#structure)
 - [Quick start](#quick-start)
 - [Edit any page](#edit-any-page) — page-by-page reference
