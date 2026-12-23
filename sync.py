@@ -481,7 +481,7 @@ def build_about(profile: dict, education: list[dict], awards: dict) -> str:
         f'{edu_html}\n'
         '    </section>\n\n'
         '    <section>\n'
-        '      <h2>Awards &amp; recognition</h2>\n'
+        '      <h2>Awards &amp; Recognition</h2>\n'
         '      <ul>\n'
         f'{awards_html}\n'
         '      </ul>\n'
