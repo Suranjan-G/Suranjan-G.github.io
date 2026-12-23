@@ -297,7 +297,9 @@ def footer_html(profile: dict) -> str:
         f'      © {esc(profile.get("name", ""))} ·\n'
         f'      <a href="mailto:{esc(profile.get("email", ""))}">Email</a> ·\n'
         f'      <a href="{esc(profile.get("linkedin", ""))}">LinkedIn</a> ·\n'
-        f'      <a href="{esc(profile.get("scholar", ""))}">Scholar</a> ·\n'
+        + (f'      <a href="{esc(profile["github"])}">GitHub</a> ·\n'
+           if profile.get("github") else '')
+        + f'      <a href="{esc(profile.get("scholar", ""))}">Scholar</a> ·\n'
         f'      <a href="{esc(profile.get("dataport", ""))}">IEEE Dataport</a>\n'
         '    </div>\n'
         '  </footer>\n'
@@ -755,8 +757,8 @@ def build_talks(profile: dict, talks: list[dict], manifest: dict) -> str:
         # Optional links
         link_bits = []
         for key, label in [("slides", "Slides"), ("video", "Video"),
-                           ("event", "Event page"), ("post", "LinkedIn post"),
-                           ("whitepaper", "Whitepaper")]:
+                           ("event", "Event page"), ("whitepaper", "Whitepaper"),
+                           ("post", "LinkedIn post")]:
             url = (t.get(key) or "").strip()
             if url:
                 link_bits.append(f'            <a href="{esc(url)}">{label}</a>')
