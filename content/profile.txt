@@ -17,7 +17,7 @@ photo: /img/profile.jpg
 home_title: Suranjan Goswami — AI & Computer Vision Researcher
 home_description: Suranjan Goswami, PhD. AI and Computer Vision researcher. Postdoctoral Fellow at SKKU, South Korea; former Head of R&D at Nasiko. Agentic AI, 3D vision, thermal image processing. ICLR 2026 and NeurIPS 2026 workshop publications.
 hero_intro: Postdoctoral Fellow at Sungkyunkwan University (SKKU), South Korea, in the lab of Prof. Sunkook Kim, from January 2027. Before that I was Head of R&D at Nasiko, where I led research on multi-agent systems: agent memory, handoffs, evaluation, and orchestration. Earlier I was Senior Research Engineer at Ola Electric (Kruti pipeline; 3D vision for factory automation) and Computer Vision Engineer at Trimble. My PhD focused on thermal image processing, colorization, and generative models.
-hero_recent: Recent: a ==NeurIPS 2026 paper== on why agents act on stale shared memory (_Agents Retrieve but Do Not Re-Derive_) and an _Information Fusion_ 2025 paper (IF: 14.7) on a diffusion-based network for thermal pedestrian colorization.
+hero_recent: Recent: a ==NeurIPS 2026 paper== on why agents act on stale shared memory (_Agents Retrieve but Do Not Re-Derive_) and an _Information Fusion_ 2025 paper (IF: 17.4) on a diffusion-based network for thermal pedestrian colorization.
 
 # ---- About page ----
 about_description: About Suranjan Goswami — Agentic AI & Computer Vision researcher, PhD from IIIT Allahabad. Background, education, awards, and hobbies.
@@ -36,7 +36,7 @@ experience_description: Suranjan Goswami's work experience: SKKU, Nasiko, Ola El
 experience_lead: A decade across DRDO, Trimble, Ola Electric, and Nasiko, spanning image processing research, industrial 3D vision, and agentic AI. Now a Postdoctoral Fellow at SKKU, South Korea, in the Department of Advanced Materials Science and Engineering.
 
 # ---- Publications page ----
-publications_description: Publications by Suranjan Goswami: NeurIPS 2026 workshop, ICLR 2026 (A*), Information Fusion 2025 (IF: 14.7), Pattern Recognition Letters 2020, and IEEE Dataport releases.
+publications_description: Publications by Suranjan Goswami: NeurIPS 2026 workshop, ICLR 2026 (A*), Information Fusion 2025 (IF: 17.4), Pattern Recognition Letters 2020, and IEEE Dataport releases.
 publications_lead: Peer-reviewed papers, conference publications, and open datasets. Also on [Google Scholar](https://scholar.google.com/citations?user=N1s3fL4AAAAJ&hl=en).
 
 # ---- Events page ----
@@ -47,6 +47,7 @@ talks_lead: Invited talks, conference presentations, roundtables, and events whe
 email: suranjan_arcade@yahoo.co.in
 email_alt: mail@suranjangoswami.com
 linkedin: https://www.linkedin.com/in/suranjan-goswami/
+github: https://github.com/Suranjan-G
 scholar: https://scholar.google.com/citations?user=N1s3fL4AAAAJ&hl=en
 dataport: https://ieee-dataport.org/authors/suranjan-goswami
 
@@ -54,7 +55,7 @@ dataport: https://ieee-dataport.org/authors/suranjan-goswami
 highlights:
   - **NeurIPS 2026, RAAAI**: _Agents Retrieve but Do Not Re-Derive_. When agents share memory, they keep acting on stored decisions after the facts behind them change.
   - **ICLR 2026** — _IndicVisionBench_, benchmarking cultural and multilingual understanding in VLMs.
-  - **Information Fusion, 2025** — Diffusion network with Segment Anything for guided thermal pedestrian colorization (IF: 14.7).
+  - **Information Fusion, 2025** — Diffusion network with Segment Anything for guided thermal pedestrian colorization (IF: 17.4).
   - **Global winner, Trimble Hackathon 2022** — XR-based 3D BIM registration system, from among 250 teams.
   - **Young Alumnus Award 2024** — IEM Kolkata.
   - **DRDO grant delivery** — Illumination normalization & thermal image colorization modules under grant 2535/DIPR-II/MD/CARS-01.

@@ -395,7 +395,9 @@ def build_home(profile: dict) -> str:
         + (f'        <a href="mailto:{esc(profile["email_alt"])}">{esc(profile["email_alt"])}</a>\n'
            if profile.get("email_alt") else '')
         + f'        <a href="{esc(profile.get("linkedin", ""))}">LinkedIn</a>\n'
-        f'        <a href="{esc(profile.get("scholar", ""))}">Google Scholar</a>\n'
+        + (f'        <a href="{esc(profile["github"])}">GitHub</a>\n'
+           if profile.get("github") else '')
+        + f'        <a href="{esc(profile.get("scholar", ""))}">Google Scholar</a>\n'
         f'        <a href="{esc(profile.get("dataport", ""))}">IEEE Dataport</a>\n'
         '      </div>\n'
         '      </div>\n'
