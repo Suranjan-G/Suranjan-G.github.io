@@ -58,7 +58,7 @@ highlights:
   - **Information Fusion, 2025** — Diffusion network with Segment Anything for guided thermal pedestrian colorization (IF: 17.4).
   - **Global winner, Trimble Hackathon 2022** — XR-based 3D BIM registration system, from among 250 teams.
   - **Young Alumnus Award 2024** — IEM Kolkata.
-  - **DRDO grant delivery** — Illumination normalization & thermal image colorization modules under grant 2535/DIPR-II/MD/CARS-01.
+  - **DRDO, Govt of India Research Grant** — Illumination normalization & thermal image colorization modules under grant 2535/DIPR-II/MD/CARS-01.
 
 # ---- Home page "Research interests" (skill-tag pills) ----
 interests:
