@@ -8,14 +8,27 @@
 #   sub_bullets Optional nested bullets — rendered under the LAST item in bullets
 
 ---
-title: Research Scientist
-org: Nasiko
-dates: 04/2026 – Present
+title: Postdoctoral Fellow
+org: Sungkyunkwan University (SKKU), South Korea
+dates: 01/2027 – Present
 bullets:
-  - Agentic AI research and development, with multiple publications
-  - Routing agent framework for the Agentic AI orchestration layer
-  - Developed the observability and explainability layer for A2A compliance and connections
+  - Postdoctoral research in the lab of **Prof. Sunkook Kim**
+
+---
+title: Head of R&D
+org: Nasiko
+dates: 04/2026 – 12/2026
+bullets:
+  - Led research and development for Nasiko's agentic AI platform; set the research agenda and ran the paper pipeline
+  - Research on multi-agent systems: shared agent memory, agent-to-agent handoffs, agent evaluation, failure monitoring, and GUI-agent drift
+  - Paper at the **NeurIPS 2026** Workshop on Resource-Aware Agentic AI, with several more papers under review at major AI venues
+  - Led a multi-author survey of agent-to-agent communication protocols (MCP, A2A, ACP, ANP and others), with external protocol designers as co-authors
+  - Routing agent framework for the agentic AI orchestration layer
+  - Observability and explainability layer for A2A compliance and connections
   - Cost-bound token strategy for agent usage
+  - Distilled and deployed a query-decomposition model as an API service for agent retrieval
+  - Integration roadmap between Nasiko and the NANDA agent ecosystem, covering agent identity, discovery, and governance
+  - Interviewed and assessed candidates for the research team
 
 ---
 title: Senior Research Engineer
