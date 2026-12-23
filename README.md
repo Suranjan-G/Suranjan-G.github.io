@@ -14,6 +14,10 @@ Others are welcome to use this site as a template for their own personal website
 
 Please replace all of my personal content (bio, photo, publications, talks) before you publish your copy.
 
+### License
+
+The code and template (`sync.py`, `styles.css`, and the page structure) are released under the [MIT License](LICENSE). My personal content is not covered by that license: the text in `content/` and `talks/details.txt`, the photo in `img/`, and the talk media. It stays mine. Please do not reuse it.
+
 ## Contents
 
 - [Use this as a template](#use-this-as-a-template)
