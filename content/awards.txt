@@ -23,4 +23,4 @@ certificates:
   - 2012 — Advanced Java project, HCL Infosystems
   - 2010 — Data Structures & Algorithms, IBM
 
-hobbies: Reading, travelling, and Booktubing.
+hobbies: Reading, travelling, and Booktubing on my YouTube channel, [@trippybookster](https://www.youtube.com/@trippybookster).
