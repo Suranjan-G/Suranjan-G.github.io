@@ -53,7 +53,7 @@ dataport: https://ieee-dataport.org/authors/suranjan-goswami
 
 # ---- Home page "Selected highlights" (bulleted list) ----
 highlights:
-  - **NeurIPS 2026, RAAAI**: _Agents Retrieve but Do Not Re-Derive_. When agents share memory, they keep acting on stored decisions after the facts behind them change.
+  - **NeurIPS 2026**: _Agents Retrieve but Do Not Re-Derive_. When agents share memory, they keep acting on stored decisions after the facts behind them change.
   - **ICLR 2026** — _IndicVisionBench_, benchmarking cultural and multilingual understanding in VLMs.
   - **Information Fusion, 2025** — Diffusion network with Segment Anything for guided thermal pedestrian colorization (IF: 17.4).
   - **Global winner, Trimble Hackathon 2022** — XR-based 3D BIM registration system, from among 250 teams.
